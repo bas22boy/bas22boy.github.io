@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Homemeal"><title>Homemeal</title><rect width="512" height="512" rx="112" fill="#1f7a4d"/>
+<g>
+  <circle cx="300" cy="196" r="50" fill="#ffb38a"/>
+  <path d="M300 150 l10 -14 l2 16 l16 -4 l-12 12 l-16 4 l-16 -4 l-12 -12 l16 4 l2 -16 z" fill="#1f7a4d" opacity=".55"/>
+  <path d="M206 250 C 190 170 214 112 280 92 C 282 160 262 214 206 250 Z" fill="#bff0d2"/>
+  <path d="M206 250 C 222 196 240 160 266 122" stroke="#1f7a4d" stroke-width="10" stroke-linecap="round" fill="none" opacity=".35"/>
+  <path d="M120 236 L392 236 L376 392 Q374 412 354 412 L158 412 Q138 412 136 392 Z" fill="#ffffff"/>
+  <path d="M120 236 L72 286 L96 300 L140 256 Z M392 236 L440 286 L416 300 L372 256 Z" fill="#ffffff" opacity=".7"/>
+  <rect x="216" y="300" width="80" height="20" rx="10" fill="#1f7a4d"/>
+</g></svg>

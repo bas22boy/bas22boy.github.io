@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Homemeal"><title>Homemeal</title><rect width="512" height="512" rx="112" fill="#f2f4f3"/><g transform="translate(76 92) scale(1.5)">
+<g>
+  <path d="M58 104 L176 104 L206 80 L92 80 Z" fill="#145a37"/>
+  <g transform="rotate(-14 104 70)">
+    <rect x="88" y="14" width="34" height="106" rx="17" fill="#e3ad62"/>
+    <path d="M97 36 l16 -6 M97 56 l16 -6 M97 76 l16 -6" stroke="#f6dcae" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M146 22 q-4 -18 4 -26 q2 12 4 22 q6 -14 16 -18 q-4 14 -10 24 z" fill="#2f9e5f"/>
+  <path d="M138 26 L172 26 L158 118 Q156 124 154 118 Z" fill="#f07f35" transform="rotate(10 155 70)"/>
+  <g transform="rotate(8 176 80)">
+    <path d="M160 52 L192 52 L192 112 L160 112 Z" fill="#ffffff"/>
+    <path d="M160 52 L168 36 L184 36 L192 52 Z" fill="#e3ece7"/>
+    <rect x="160" y="70" width="32" height="18" fill="#7fd6a4"/>
+  </g>
+  <circle cx="86" cy="96" r="28" fill="#e2483d"/>
+  <path d="M74 82 q6 -6 12 -4" stroke="#ffffff" stroke-opacity=".6" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <path d="M86 70 q-2 -12 4 -18" stroke="#5b3a24" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M90 60 q14 -12 26 -4 q-12 12 -26 4 z" fill="#4cbf7a"/>
+  <path d="M40 104 L200 104 L192 206 Q191 214 183 214 L57 214 Q49 214 48 206 Z" fill="#1f7a4d"/>
+  <path d="M40 104 L200 104 L198 128 L42 128 Z" fill="#17633e" opacity=".55"/>
+  <path d="M40 104 L4 146 Q2 150 8 150 L44 128 Z" fill="#2b9563"/>
+  <path d="M200 104 L236 146 Q238 150 232 150 L196 128 Z" fill="#2b9563"/>
+</g></g></svg>
